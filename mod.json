@@ -5,8 +5,14 @@
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
 	"author" : "HOMM modding community",
 	"contact" : "madaosoul@gmail.com",
-	"version" : "1.3.7",
+	"version" : "1.3.8",
 	"changelog" : {
+		"1.3.8" : [
+			"Fix biome template identifiers and reduce excessive toxic pools",
+			"Restore ash06 and add seven adventure object templates",
+			"Preserve legacy garrison identifiers and clean obsolete battle assets",
+			"Convert bitmap assets to PNG while preserving indexed palettes"
+		],
 		"1.3.7" : [
 			"Update grail rumor (vcmi-1.8 feature) "
 		],
@@ -121,6 +127,7 @@
 		"config/asphalt objects/holes.json",
 		"config/asphalt objects/mountains.json",
 		"config/asphalt objects/mines.json",
+		"config/asphalt objects/economy.json",
 		"config/asphalt objects/rocks.json",
 		"config/asphalt objects/ruins.json",
 		"config/asphalt objects/sign.json",

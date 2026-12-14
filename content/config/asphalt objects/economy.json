@@ -1,0 +1,156 @@
+{
+	"core:campfire": {
+		"types": {
+			"campfire": {
+				"templates": {
+					"asphaltQA03Campfire": {
+						"animation": "AVXcflv0",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVA"
+						],
+						"allowedTerrains": [
+							"asphalt"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:magicWell": {
+		"types": {
+			"magicWell": {
+				"templates": {
+					"asphaltQA03MagicWell": {
+						"animation": "AVXwelr0",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVA"
+						],
+						"allowedTerrains": [
+							"asphalt"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:creatureBank": {
+		"types": {
+			"medusaStore": {
+				"templates": {
+					"asphaltQA03CreatureBank": {
+						"animation": "AVXbnk50",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVAB"
+						],
+						"allowedTerrains": [
+							"asphalt"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:cartographer": {
+		"types": {
+			"cartographerLand": {
+				"templates": {
+					"asphaltQA03Cartographer": {
+						"animation": "AVXmaps0",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVAB"
+						],
+						"allowedTerrains": [
+							"asphalt"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:hillFort": {
+		"types": {
+			"object": {
+				"templates": {
+					"asphaltQA03HillFort": {
+						"animation": "AVXhild0",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVBA"
+						],
+						"allowedTerrains": [
+							"asphalt"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:crypt": {
+		"types": {
+			"crypt": {
+				"templates": {
+					"asphaltQA03Crypt": {
+						"animation": "AVXgyne0",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVBAB"
+						],
+						"allowedTerrains": [
+							"asphalt"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:tradingPost": {
+		"types": {
+			"object": {
+				"templates": {
+					"asphaltQA03TradingPost": {
+						"animation": "AVXpost0",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVBA"
+						],
+						"allowedTerrains": [
+							"asphalt"
+						]
+					}
+				}
+			}
+		}
+	}
+}

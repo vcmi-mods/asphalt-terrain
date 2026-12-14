@@ -21,7 +21,7 @@
 		"types" : {
 			"object" : {
 				"templates" : {
-					"AVLctrd0" : {
+					"asphAVLctrd0" : {
 						"animation" : "asphalt holes/AVLctrd0",
 						"mask" : [
 							"BB"
