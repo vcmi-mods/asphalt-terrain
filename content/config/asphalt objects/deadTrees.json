@@ -93,7 +93,7 @@
 						]
 					},
 					"ash06" : {
-						"animation" : "asphalt deadTrees/ash04",
+						"animation" : "asphalt deadTrees/ash06",
 						"mask" : [
 							"VVVV",
 							"VVBB",

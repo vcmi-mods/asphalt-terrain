@@ -1,64 +1,64 @@
 {
-	"asphaltbones01" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "animal"
+	"asphaltbones01": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "animal"
 		},
-		"templates" : [
+		"templates": [
 			"asphAVXSKDS1",
 			"asphAVXSKDS2"
 		]
 	},
-	"carcass" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "other"
+	"carcass": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "other"
 		},
-		"templates" : [
+		"templates": [
 			"Carcass1",
 			"Carcass2",
 			"Carcass3",
 			"Carcass4"
 		]
 	},
-	"dinoSkeleton" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "animal"
+	"dinoSkeleton": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "animal"
 		},
-		"templates" : [
+		"templates": [
 			"DinoSkl1",
 			"DinoSkl2",
 			"DinoSkl3"
 		]
 	},
-	"dragonSkeleton" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "animal"
+	"dragonSkeleton": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "animal"
 		},
-		"templates" : [
+		"templates": [
 			"DragSkl5",
 			"DragSkl7",
 			"DragSkl8"
 		]
 	},
-	"snakeSkeleton" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "animal"
+	"snakeSkeleton": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "animal"
 		},
-		"templates" : [
+		"templates": [
 			"SSkel1",
 			"SSkel2"
 		]
 	},
-	"asphaltCrater" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "crater"
+	"asphaltCrater": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "crater"
 		},
-		"templates" : [
+		"templates": [
 			"asphavlc10a0",
 			"asphavlc11a0",
 			"asphavlc12a0",
@@ -74,12 +74,12 @@
 			"asphavlctra0"
 		]
 	},
-	"deadTrees" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "tree"
+	"deadTrees": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "tree"
 		},
-		"templates" : [
+		"templates": [
 			"FALG0001",
 			"FALG0002",
 			"FALG0003",
@@ -90,12 +90,12 @@
 			"FALG0009"
 		]
 	},
-	"ashTrees" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "tree"
+	"ashTrees": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "tree"
 		},
-		"templates" : [
+		"templates": [
 			"ash03",
 			"ash04",
 			"ash05",
@@ -103,18 +103,16 @@
 			"ash07"
 		]
 	},
-	"lonelyTrees" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "plant"
+	"lonelyTrees": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "plant"
 		},
-		"templates" : [
+		"templates": [
 			"FSWG0014",
 			"FSWG0015",
 			"FSWG0016",
-			"FSWG0016",
 			"FSWG0017",
-			"FSWG0018",
 			"FSWG0018",
 			"FSWG0019",
 			"FSWG0020",
@@ -122,37 +120,37 @@
 			"FSWG0022"
 		]
 	},
-	"craters" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "crater"
+	"craters": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "crater"
 		},
-		"templates" : [
-			"AVLctrd0",
+		"templates": [
+			"asphAVLctrd0",
 			"FVOD0120"
 		]
 	},
-	"dormantVolcano" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "mountain"
+	"dormantVolcano": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "mountain"
 		},
-		"templates" : [
-			"AVLMTVO1",
-			"AVLMTVO2",
-			"AVLMTVO3",
-			"AVLMTVO4",
-			"AVLMTVO5",
-			"AVLMTVO6",
+		"templates": [
+			"AVLMTVA1",
+			"AVLMTVA2",
+			"AVLMTVA3",
+			"AVLMTVA4",
+			"AVLMTVA5",
+			"AVLMTVA6",
 			"Volc1"
 		]
 	},
-	"dormantVolcano2" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "mountain"
+	"dormantVolcano2": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "mountain"
 		},
-		"templates" : [
+		"templates": [
 			"vcan01",
 			"vcan02",
 			"vcan03",
@@ -174,12 +172,12 @@
 			"vcan19"
 		]
 	},
-	"dormantVolcano3" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "mountain"
+	"dormantVolcano3": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "mountain"
 		},
-		"templates" : [
+		"templates": [
 			"VIsl01",
 			"VIsl02",
 			"VIsl03",
@@ -197,15 +195,15 @@
 			"VIsl15",
 			"VIsl16",
 			"VIsl17",
-			"vcan18"
+			"VIsl18"
 		]
 	},
-	"toxicMountain1" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "mountain"
+	"toxicMountain1": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "mountain"
 		},
-		"templates" : [
+		"templates": [
 			"AltGrMt1",
 			"AltGrMt2",
 			"AltGrMt3",
@@ -214,12 +212,12 @@
 			"AltGrMt6"
 		]
 	},
-	"toxicMountain2" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "mountain"
+	"toxicMountain2": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "mountain"
 		},
-		"templates" : [
+		"templates": [
 			"asphmntswp01",
 			"asphmntswp02",
 			"asphmntswp03",
@@ -228,12 +226,12 @@
 			"asphmntswp06"
 		]
 	},
-	"asphaltMountain4" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "mountain"
+	"asphaltMountain4": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "mountain"
 		},
-		"templates" : [
+		"templates": [
 			"FDTD0001",
 			"FDTD0002",
 			"FDTD0003",
@@ -245,12 +243,12 @@
 			"FDTM0001"
 		]
 	},
-	"asphaltRocksHills01" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "rock"
+	"asphaltRocksHills01": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "rock"
 		},
-		"templates" : [
+		"templates": [
 			"FDTD0009",
 			"FDTD0010",
 			"FDTD0011",
@@ -274,12 +272,12 @@
 			"FDTD0029"
 		]
 	},
-	"ruins" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "structure"
+	"ruins": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "structure"
 		},
-		"templates" : [
+		"templates": [
 			"HsRuin01",
 			"HsRuin02",
 			"HsRuin03",
@@ -289,42 +287,18 @@
 			"HsRuin07"
 		]
 	},
-	"asphaltToxicFlow01" : {
-		"biome" : {
-			"terrain" : "asphalt",
-			"objectType" : "lake"
+	"asphaltToxicFlow01": {
+		"biome": {
+			"terrain": "asphalt",
+			"objectType": "lake"
 		},
-		"templates" : [
+		"templates": [
 			"FrgCra01",
-			"FrgCra02",
-			"FrgCra03",
-			"FrgCra04",
-			"FrgCra05",
-			"FrgCra06",
-			"FrgCra07",
-			"FrgCra08",
-			"FrgCra09",
-			"FrgCra10",
-			"FrgCra11",
 			"FrgCra12",
-			"FrgCra13",
-			"FrgCra14",
 			"FrgCra15",
-			"FrgCra16",
-			"FrgCra17",
-			"FrgCra18",
 			"FrgCra19",
-			"FrgCra20",
 			"FrgCra21",
-			"FrgCra22",
-			"FrgCra23",
-			"FrgCra24",
-			"FrgCra25",
-			"FrgCra26",
-			"FrgCra27",
-			"FrgCra28",
-			"FrgCra29",
-			"FrgCra29"
+			"FrgCra26"
 		]
 	}
 }
