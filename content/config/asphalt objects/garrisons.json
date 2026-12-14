@@ -2,7 +2,9 @@
 	"core:garrisonHorizontal" : {
 		"types" : {
 			"asphaltGarrison" : {
-				"compatibilityIdentifiers" : [ "object" ],
+				"compatibilityIdentifiers" : [
+					"object"
+				],
 				//"rmg": {
 				//	"zoneLimit": 2,
 				//	"value": 1000,
@@ -32,7 +34,9 @@
 	"core:garrisonVertical" : {
 		"types" : {
 			"asphaltGarrison" : {
-				"compatibilityIdentifiers" : [ "object" ],
+				"compatibilityIdentifiers" : [
+					"object"
+				],
 				//"rmg": {
 				//	"zoneLimit": 1,
 				//	"value": 1000,
